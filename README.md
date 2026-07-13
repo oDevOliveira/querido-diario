@@ -28,7 +28,6 @@ q-diario/
 │
 ├── menu.py
 ├── banco_de_dados.py
-├── dados_diario.db
 └── README.md
 ```
 
